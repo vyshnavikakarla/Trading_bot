@@ -1,0 +1,17 @@
+2026-02-26 18:11:56,976 - INFO - Order Request -> Symbol: BTCUSDT, Side: BUY, Type: MARKET, Qty: 0.001, Price: None
+2026-02-26 18:11:58,606 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-26 18:11:58,606 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-27 14:37:37,971 - INFO - Order Request -> Symbol: BTCUSDT, Side: BUY, Type: MARKET, Qty: 0.001, Price: None
+2026-02-27 14:37:40,770 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-27 14:37:40,770 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-27 14:40:04,164 - INFO - Order Request -> Symbol: BTCUSDT, Side: SELL, Type: LIMIT, Qty: 0.001, Price: 60000
+2026-02-27 14:40:09,039 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-27 14:40:09,039 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-27 14:41:09,937 - INFO - Order Request -> Symbol: BTCUSDT, Side: SELL, Type: STOP_MARKET, Qty: 0.001, Price: 58000
+2026-02-27 14:41:12,696 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-27 14:41:12,696 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-27 14:41:25,362 - INFO - Order Request -> Symbol: BTCUSDT, Side: SELL, Type: STOP_MARKET, Qty: 0.001, Price: 58000
+2026-02-27 14:41:27,334 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-27 14:41:27,334 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-27 14:42:14,233 - ERROR - Failed to set leverage: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-27 14:42:14,233 - ERROR - APIError(code=-2015): Invalid API-key, IP, or permissions for action
